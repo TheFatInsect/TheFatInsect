@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 30 800 210" role="img" aria-labelledby="title desc">
   <title id="title">Token usage</title>
-  <desc id="desc">Daily token usage for the most recent 30 active days and the five most-used models of all time, with 19,184,626,180 tokens used as of December 07, 2026.</desc>
+  <desc id="desc">Daily token usage for the most recent 30 active days and the five most-used models of all time, with 19,732,834,393 tokens used as of December 08, 2026.</desc>
   <style>
     text { font-family: "Ubuntu", "Helvetica", "Arial", sans-serif; }
     .total { fill: #00000f; font-size: 13px; font-weight: 500; }
@@ -14,54 +14,54 @@
     .model-bar { fill: #47a042; }
   </style>
   <rect width="800" height="240" fill="#ffffff"/>
-  <text x="400" y="46" text-anchor="middle" class="total">All-time token usage: 19,184,626,180 as of December 07, 2026</text>
-  <rect x="30.8" y="146.5" width="9.8" height="57.5" rx="4.9" class="daily-bar"><title>2026-10-31: 145,476,085 tokens</title></rect>
-  <rect x="46.1" y="198.9" width="9.8" height="5.1" rx="4.9" class="daily-bar"><title>2026-11-01: 12,848,425 tokens</title></rect>
-  <rect x="61.4" y="147.2" width="9.8" height="56.8" rx="4.9" class="daily-bar"><title>2026-11-02: 143,921,142 tokens</title></rect>
-  <rect x="76.8" y="171.7" width="9.8" height="32.3" rx="4.9" class="daily-bar"><title>2026-11-03: 81,859,948 tokens</title></rect>
-  <rect x="92.1" y="188.5" width="9.8" height="15.5" rx="4.9" class="daily-bar"><title>2026-11-04: 39,230,724 tokens</title></rect>
-  <rect x="107.4" y="200.3" width="9.8" height="3.7" rx="4.9" class="daily-bar"><title>2026-11-07: 9,357,897 tokens</title></rect>
-  <rect x="122.8" y="199.6" width="9.8" height="4.4" rx="4.9" class="daily-bar"><title>2026-11-08: 11,238,371 tokens</title></rect>
-  <rect x="138.1" y="149.6" width="9.8" height="54.4" rx="4.9" class="daily-bar"><title>2026-11-09: 137,684,310 tokens</title></rect>
-  <rect x="153.4" y="147.0" width="9.8" height="57.0" rx="4.9" class="daily-bar"><title>2026-11-10: 144,352,834 tokens</title></rect>
-  <rect x="168.8" y="94.5" width="9.8" height="109.5" rx="4.9" class="daily-bar"><title>2026-11-11: 277,203,138 tokens</title></rect>
-  <rect x="184.1" y="119.0" width="9.8" height="85.0" rx="4.9" class="daily-bar"><title>2026-11-12: 215,219,599 tokens</title></rect>
-  <rect x="199.4" y="164.4" width="9.8" height="39.6" rx="4.9" class="daily-bar"><title>2026-11-13: 100,229,609 tokens</title></rect>
-  <rect x="214.8" y="174.9" width="9.8" height="29.1" rx="4.9" class="daily-bar"><title>2026-11-14: 73,691,863 tokens</title></rect>
-  <rect x="230.1" y="181.6" width="9.8" height="22.4" rx="4.9" class="daily-bar"><title>2026-11-15: 56,759,329 tokens</title></rect>
-  <rect x="245.4" y="199.9" width="9.8" height="4.1" rx="4.9" class="daily-bar"><title>2026-11-17: 10,376,451 tokens</title></rect>
-  <rect x="260.8" y="192.2" width="9.8" height="11.8" rx="4.9" class="daily-bar"><title>2026-11-24: 29,951,670 tokens</title></rect>
-  <rect x="276.1" y="179.6" width="9.8" height="24.4" rx="4.9" class="daily-bar"><title>2026-11-25: 61,721,983 tokens</title></rect>
-  <rect x="291.4" y="179.0" width="9.8" height="25.0" rx="4.9" class="daily-bar"><title>2026-11-26: 63,408,028 tokens</title></rect>
-  <rect x="306.8" y="187.5" width="9.8" height="16.5" rx="4.9" class="daily-bar"><title>2026-11-27: 41,788,796 tokens</title></rect>
-  <rect x="322.1" y="192.3" width="9.8" height="11.7" rx="4.9" class="daily-bar"><title>2026-11-28: 29,748,934 tokens</title></rect>
-  <rect x="337.4" y="161.0" width="9.8" height="43.0" rx="4.9" class="daily-bar"><title>2026-11-29: 108,955,841 tokens</title></rect>
-  <rect x="352.8" y="200.6" width="9.8" height="3.4" rx="4.9" class="daily-bar"><title>2026-11-30: 8,731,000 tokens</title></rect>
-  <rect x="368.1" y="194.7" width="9.8" height="9.3" rx="4.9" class="daily-bar"><title>2026-12-01: 23,602,476 tokens</title></rect>
-  <rect x="383.4" y="188.9" width="9.8" height="15.1" rx="4.9" class="daily-bar"><title>2026-12-02: 38,230,651 tokens</title></rect>
-  <rect x="398.8" y="82.0" width="9.8" height="122.0" rx="4.9" class="daily-bar peak"><title>2026-12-03: 308,883,301 tokens</title></rect>
-  <rect x="414.1" y="155.0" width="9.8" height="49.0" rx="4.9" class="daily-bar"><title>2026-12-04: 123,973,423 tokens</title></rect>
-  <rect x="429.4" y="189.6" width="9.8" height="14.4" rx="4.9" class="daily-bar"><title>2026-12-05: 36,478,689 tokens</title></rect>
-  <rect x="444.8" y="200.0" width="9.8" height="4.0" rx="4.9" class="daily-bar"><title>2026-12-06: 10,034,140 tokens</title></rect>
-  <rect x="460.1" y="191.3" width="9.8" height="12.7" rx="4.9" class="daily-bar"><title>2026-12-07: 32,054,290 tokens</title></rect>
-  <rect x="475.4" y="202.0" width="9.8" height="2.0" rx="4.9" class="daily-bar"><title>2026-12-08: 118,712 tokens</title></rect>
-  <text x="403.7" y="75" text-anchor="middle" class="peak-value">308,883,301</text>
+  <text x="400" y="46" text-anchor="middle" class="total">All-time token usage: 19,732,834,393 as of December 08, 2026</text>
+  <rect x="30.8" y="199.8" width="9.8" height="4.2" rx="4.9" class="daily-bar"><title>2026-11-01: 12,848,425 tokens</title></rect>
+  <rect x="46.1" y="157.3" width="9.8" height="46.7" rx="4.9" class="daily-bar"><title>2026-11-02: 143,921,142 tokens</title></rect>
+  <rect x="61.4" y="177.5" width="9.8" height="26.5" rx="4.9" class="daily-bar"><title>2026-11-03: 81,859,948 tokens</title></rect>
+  <rect x="76.8" y="191.3" width="9.8" height="12.7" rx="4.9" class="daily-bar"><title>2026-11-04: 39,230,724 tokens</title></rect>
+  <rect x="92.1" y="201.0" width="9.8" height="3.0" rx="4.9" class="daily-bar"><title>2026-11-07: 9,357,897 tokens</title></rect>
+  <rect x="107.4" y="200.4" width="9.8" height="3.6" rx="4.9" class="daily-bar"><title>2026-11-08: 11,238,371 tokens</title></rect>
+  <rect x="122.8" y="159.4" width="9.8" height="44.6" rx="4.9" class="daily-bar"><title>2026-11-09: 137,684,310 tokens</title></rect>
+  <rect x="138.1" y="157.2" width="9.8" height="46.8" rx="4.9" class="daily-bar"><title>2026-11-10: 144,352,834 tokens</title></rect>
+  <rect x="153.4" y="114.1" width="9.8" height="89.9" rx="4.9" class="daily-bar"><title>2026-11-11: 277,203,138 tokens</title></rect>
+  <rect x="168.8" y="134.2" width="9.8" height="69.8" rx="4.9" class="daily-bar"><title>2026-11-12: 215,219,599 tokens</title></rect>
+  <rect x="184.1" y="171.5" width="9.8" height="32.5" rx="4.9" class="daily-bar"><title>2026-11-13: 100,229,609 tokens</title></rect>
+  <rect x="199.4" y="180.1" width="9.8" height="23.9" rx="4.9" class="daily-bar"><title>2026-11-14: 73,691,863 tokens</title></rect>
+  <rect x="214.8" y="185.6" width="9.8" height="18.4" rx="4.9" class="daily-bar"><title>2026-11-15: 56,759,329 tokens</title></rect>
+  <rect x="230.1" y="200.6" width="9.8" height="3.4" rx="4.9" class="daily-bar"><title>2026-11-17: 10,376,451 tokens</title></rect>
+  <rect x="245.4" y="194.3" width="9.8" height="9.7" rx="4.9" class="daily-bar"><title>2026-11-24: 29,951,670 tokens</title></rect>
+  <rect x="260.8" y="184.0" width="9.8" height="20.0" rx="4.9" class="daily-bar"><title>2026-11-25: 61,721,983 tokens</title></rect>
+  <rect x="276.1" y="183.4" width="9.8" height="20.6" rx="4.9" class="daily-bar"><title>2026-11-26: 63,408,028 tokens</title></rect>
+  <rect x="291.4" y="190.5" width="9.8" height="13.5" rx="4.9" class="daily-bar"><title>2026-11-27: 41,788,796 tokens</title></rect>
+  <rect x="306.8" y="194.4" width="9.8" height="9.6" rx="4.9" class="daily-bar"><title>2026-11-28: 29,748,934 tokens</title></rect>
+  <rect x="322.1" y="168.7" width="9.8" height="35.3" rx="4.9" class="daily-bar"><title>2026-11-29: 108,955,841 tokens</title></rect>
+  <rect x="337.4" y="201.2" width="9.8" height="2.8" rx="4.9" class="daily-bar"><title>2026-11-30: 8,731,000 tokens</title></rect>
+  <rect x="352.8" y="196.3" width="9.8" height="7.7" rx="4.9" class="daily-bar"><title>2026-12-01: 23,602,476 tokens</title></rect>
+  <rect x="368.1" y="191.6" width="9.8" height="12.4" rx="4.9" class="daily-bar"><title>2026-12-02: 38,230,651 tokens</title></rect>
+  <rect x="383.4" y="103.9" width="9.8" height="100.1" rx="4.9" class="daily-bar"><title>2026-12-03: 308,883,301 tokens</title></rect>
+  <rect x="398.8" y="163.8" width="9.8" height="40.2" rx="4.9" class="daily-bar"><title>2026-12-04: 123,973,423 tokens</title></rect>
+  <rect x="414.1" y="192.2" width="9.8" height="11.8" rx="4.9" class="daily-bar"><title>2026-12-05: 36,478,689 tokens</title></rect>
+  <rect x="429.4" y="200.7" width="9.8" height="3.3" rx="4.9" class="daily-bar"><title>2026-12-06: 10,034,140 tokens</title></rect>
+  <rect x="444.8" y="193.6" width="9.8" height="10.4" rx="4.9" class="daily-bar"><title>2026-12-07: 32,054,290 tokens</title></rect>
+  <rect x="460.1" y="82.0" width="9.8" height="122.0" rx="4.9" class="daily-bar peak"><title>2026-12-08: 376,274,783 tokens</title></rect>
+  <rect x="475.4" y="197.7" width="9.8" height="6.3" rx="4.9" class="daily-bar"><title>2026-12-09: 19,484,702 tokens</title></rect>
+  <text x="465.0" y="75" text-anchor="middle" class="peak-value">376,274,783</text>
   <text x="530" y="75" class="model-name">gpt-5.6-sol</text>
   <text x="772" y="75" text-anchor="end" class="model-value">10.9B</text>
   <rect x="530" y="81" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="81" width="242.0" height="7" rx="3.5" class="model-bar"><title>gpt-5.6-sol: 10,901,358,073 tokens</title></rect>
+  <rect x="530" y="81" width="242.0" height="7" rx="3.5" class="model-bar"><title>gpt-5.6-sol: 10,928,579,460 tokens</title></rect>
   <text x="530" y="104" class="model-name">gpt-6-astra</text>
-  <text x="772" y="104" text-anchor="end" class="model-value">6.3B</text>
+  <text x="772" y="104" text-anchor="end" class="model-value">6.8B</text>
   <rect x="530" y="110" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="110" width="140.1" height="7" rx="3.5" class="model-bar"><title>gpt-6-astra: 6,312,695,407 tokens</title></rect>
+  <rect x="530" y="110" width="151.3" height="7" rx="3.5" class="model-bar"><title>gpt-6-astra: 6,830,595,406 tokens</title></rect>
   <text x="530" y="133" class="model-name">gpt-5.5</text>
   <text x="772" y="133" text-anchor="end" class="model-value">1.8B</text>
   <rect x="530" y="139" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="139" width="39.3" height="7" rx="3.5" class="model-bar"><title>gpt-5.5: 1,769,000,346 tokens</title></rect>
+  <rect x="530" y="139" width="39.2" height="7" rx="3.5" class="model-bar"><title>gpt-5.5: 1,769,000,346 tokens</title></rect>
   <text x="530" y="162" class="model-name">gpt-6.1-sol</text>
-  <text x="772" y="162" text-anchor="end" class="model-value">112.6M</text>
+  <text x="772" y="162" text-anchor="end" class="model-value">113.2M</text>
   <rect x="530" y="168" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="168" width="4.0" height="7" rx="3.5" class="model-bar"><title>gpt-6.1-sol: 112,629,505 tokens</title></rect>
+  <rect x="530" y="168" width="4.0" height="7" rx="3.5" class="model-bar"><title>gpt-6.1-sol: 113,233,228 tokens</title></rect>
   <text x="530" y="191" class="model-name">codex-auto-review</text>
   <text x="772" y="191" text-anchor="end" class="model-value">41M</text>
   <rect x="530" y="197" width="242" height="7" rx="3.5" class="model-track"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 30 800 210" role="img" aria-labelledby="title desc">
   <title id="title">Token usage</title>
-  <desc id="desc">Daily token usage for the most recent 30 active days and the five most-used models of all time, with 22,411,297,922 tokens used as of December 22, 2026.</desc>
+  <desc id="desc">Daily token usage for the most recent 30 active days and the five most-used models of all time, with 22,546,458,748 tokens used as of December 23, 2026.</desc>
   <style>
     text { font-family: "Ubuntu", "Helvetica", "Arial", sans-serif; }
     .total { fill: #00000f; font-size: 13px; font-weight: 500; }
@@ -14,7 +14,7 @@
     .model-bar { fill: #47a042; }
   </style>
   <rect width="800" height="240" fill="#ffffff"/>
-  <text x="400" y="46" text-anchor="middle" class="total">All-time token usage: 22,411,297,922 as of December 22, 2026</text>
+  <text x="400" y="46" text-anchor="middle" class="total">All-time token usage: 22,546,458,748 as of December 23, 2026</text>
   <rect x="30.8" y="195.4" width="9.8" height="8.6" rx="4.9" class="daily-bar"><title>2026-11-15: 56,759,329 tokens</title></rect>
   <rect x="46.1" y="202.0" width="9.8" height="2.0" rx="4.9" class="daily-bar"><title>2026-11-17: 10,376,451 tokens</title></rect>
   <rect x="61.4" y="199.5" width="9.8" height="4.5" rx="4.9" class="daily-bar"><title>2026-11-24: 29,951,670 tokens</title></rect>
@@ -44,7 +44,7 @@
   <rect x="429.4" y="182.2" width="9.8" height="21.8" rx="4.9" class="daily-bar"><title>2026-12-20: 144,645,709 tokens</title></rect>
   <rect x="444.8" y="183.0" width="9.8" height="21.0" rx="4.9" class="daily-bar"><title>2026-12-21: 138,801,548 tokens</title></rect>
   <rect x="460.1" y="193.6" width="9.8" height="10.4" rx="4.9" class="daily-bar"><title>2026-12-22: 68,741,647 tokens</title></rect>
-  <rect x="475.4" y="197.2" width="9.8" height="6.8" rx="4.9" class="daily-bar"><title>2026-12-23: 45,230,920 tokens</title></rect>
+  <rect x="475.4" y="176.8" width="9.8" height="27.2" rx="4.9" class="daily-bar"><title>2026-12-23: 180,391,746 tokens</title></rect>
   <text x="403.7" y="75" text-anchor="middle" class="peak-value">808,102,803</text>
   <text x="530" y="75" class="model-name">gpt-5.6-sol</text>
   <text x="772" y="75" text-anchor="end" class="model-value">10.9B</text>
@@ -55,17 +55,17 @@
   <rect x="530" y="110" width="242" height="7" rx="3.5" class="model-track"/>
   <rect x="530" y="110" width="154.2" height="7" rx="3.5" class="model-bar"><title>gpt-6-astra: 6,964,491,281 tokens</title></rect>
   <text x="530" y="133" class="model-name">gpt-6.3-astra</text>
-  <text x="772" y="133" text-anchor="end" class="model-value">2B</text>
+  <text x="772" y="133" text-anchor="end" class="model-value">2.1B</text>
   <rect x="530" y="139" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="139" width="44.0" height="7" rx="3.5" class="model-bar"><title>gpt-6.3-astra: 1,988,157,077 tokens</title></rect>
+  <rect x="530" y="139" width="46.1" height="7" rx="3.5" class="model-bar"><title>gpt-6.3-astra: 2,083,001,455 tokens</title></rect>
   <text x="530" y="162" class="model-name">gpt-5.5</text>
   <text x="772" y="162" text-anchor="end" class="model-value">1.8B</text>
   <rect x="530" y="168" width="242" height="7" rx="3.5" class="model-track"/>
   <rect x="530" y="168" width="39.2" height="7" rx="3.5" class="model-bar"><title>gpt-5.5: 1,769,000,346 tokens</title></rect>
   <text x="530" y="191" class="model-name">codex-auto-review</text>
-  <text x="772" y="191" text-anchor="end" class="model-value">588.9M</text>
+  <text x="772" y="191" text-anchor="end" class="model-value">629.2M</text>
   <rect x="530" y="197" width="242" height="7" rx="3.5" class="model-track"/>
-  <rect x="530" y="197" width="13.0" height="7" rx="3.5" class="model-bar"><title>codex-auto-review: 588,913,048 tokens</title></rect>
+  <rect x="530" y="197" width="13.9" height="7" rx="3.5" class="model-bar"><title>codex-auto-review: 629,229,496 tokens</title></rect>
   <text x="258" y="226" text-anchor="middle" class="section">Daily usage - last 30 active days</text>
   <text x="651" y="226" text-anchor="middle" class="section">Top models - all time</text>
 </svg>
